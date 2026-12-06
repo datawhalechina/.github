@@ -66,5 +66,6 @@
 <p align="center"> WeChat：at-Sm1les</p>
 
 <h2 align="center"> Family </h2>
-<img width="1514" height="1084" alt="image" src="https://github.com/user-attachments/assets/12208234-df67-4f94-b4df-29a41b3f097e" />
+<img width="1059" height="750" alt="image" src="https://github.com/user-attachments/assets/89b47a15-8201-49c5-86b1-7f349d509831" />
+
 
